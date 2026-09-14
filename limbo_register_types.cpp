@@ -9,7 +9,7 @@
  * =============================================================================
  */
 
-#include "register_types.h"
+#include "limbo_register_types.h"
 
 #include "blackboard/bb_param/bb_aabb.h"
 #include "blackboard/bb_param/bb_array.h"
