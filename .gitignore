@@ -5,6 +5,7 @@ icons/*.import
 godot-cpp
 
 # Godot auto generated files
+*.import
 *.gen.*
 .import/
 .godot/
